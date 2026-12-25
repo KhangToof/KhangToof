@@ -1,6 +1,8 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=200&section=header&text=Hi%2C%20I'm%20Nguyen%20Tan%20Khang&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineer%20%7C%20Big%20Data%20%26%20Lakehouse%20Enthusiast&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=200&section=header&text=Hi%2C%20I'm%20Nguyen%20Tan%20Khang&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineer%20%7C%20Big%20Data%20and%20Lakehouse%20Enthusiast&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Header Banner" />
+
+  <br />
 
   <a href="https://github.com/KhangToof">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Data+Engineer+%F0%9F%9A%80;Big+Data+%26+Lakehouse+Architectures;Building+ETL+%26+Analytics+Pipelines;Always+Learning+%26+Optimizing" alt="Typing SVG" />
@@ -14,7 +16,7 @@
       <img src="https://img.shields.io/badge/Email-ntk29072003%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <a href="https://aduankan.gamer.gd/">
-      <img src="https://img.shields.io/badge/Portfolio-khangtoof.me-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff" alt="Portfolio" />
+      <img src="https://img.shields.io/badge/Portfolio-aduankan.gamer.gd-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff" alt="Portfolio" />
     </a>
     <a href="https://github.com/KhangToof">
       <img src="https://img.shields.io/badge/GitHub-KhangToof-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
